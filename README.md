@@ -1,2 +1,6 @@
-# terraform-aws-bedrock-agents-proxy
-Full-stack serverless todo app with Amazon Bedrock AI agent integration. Built with Terraform, TypeScript, React, and AWS services (Lambda, DynamoDB, API Gateway, Cognito)
+## About This Project
+
+This is a Terraform implementation of the AWS Bedrock Agents proxy pattern, 
+inspired by the [AWS Samples BedrockAgentsProxy](https://github.com/aws-samples/sample-amazon-q-developer-vibe-coded-projects/tree/main/BedrockAgentsProxy) 
+project (originally built with AWS CDK). This version provides Infrastructure as Code 
+using Terraform for easier deployment and customization.
